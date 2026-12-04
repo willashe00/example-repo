@@ -1,0 +1,1 @@
+SYSTEM_PROMPT="I'm a dictator"
